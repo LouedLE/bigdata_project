@@ -1,0 +1,2 @@
+# pyspark est deja fourni par l'image inseefrlab/onyxia-vscode-pyspark
+duckdb>=1.1
