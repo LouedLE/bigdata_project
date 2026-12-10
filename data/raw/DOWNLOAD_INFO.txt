@@ -1,0 +1,4 @@
+url=https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/regularite-mensuelle-tgv-aqst/exports/csv?delimiter=%3B
+download_date=2026-12-10T15:22:35Z
+size_bytes=2909048
+sha256=ea35772466b6c14a601bd9618ade2fd62af6620b4a91ece529ef65ccf8e5a559

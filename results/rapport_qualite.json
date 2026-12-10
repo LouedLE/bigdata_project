@@ -1,0 +1,20 @@
+{
+  "lignes_brutes": 12907,
+  "lignes_silver": 12834,
+  "lignes_quarantaine": 73,
+  "doublons_supprimes": 0,
+  "rejets_par_motif": {
+    "aucun_train_prevu": 73
+  },
+  "avertissements": {
+    "somme_des_causes_hors_99_101": 89,
+    "retard_moyen_sup15_egal_retard_moyen_tous_trains": 2062
+  },
+  "gares_depart_distinctes": 59,
+  "gares_arrivee_distinctes": 59,
+  "periode": [
+    "2018-01-01",
+    "2026-09-01"
+  ],
+  "duree_s": 45.13
+}
