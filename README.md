@@ -36,7 +36,7 @@ Bucket : `s3://user-l-lebeldepenguilly-ece/`
 ## Reproduction
 ```bash
 cd /home/onyxia/work
-git clone https://github.com/<compte>/bigdata_project.git
+git clone https://github.com/LouedLe/bigdata_project.git
 cd bigdata_project
 pip install -r requirements.txt
 export LAB_BUCKET_NAME="$KUBERNETES_NAMESPACE"   # bucket Onyxia de l'utilisateur
