@@ -1,0 +1,62 @@
+==============================================================================
+01 bronze -> silver (PySpark)
+date      : 2026-12-10 15:31:29 UTC
+namespace : user-l-lebeldepenguilly-ece
+pod       : vscode-pyspark-184469-0
+bucket    : s3://user-l-lebeldepenguilly-ece/projet-tgv/
+==============================================================================
+WARNING: Using incubator modules: jdk.incubator.vector
+Spark 4.1.1 | master=local[*]
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 1) / 1]                                                                                [Stage 5:>                                                          (0 + 1) / 1]                                                                                [Stage 9:>                                                          (0 + 1) / 1][Stage 11:>                                                         (0 + 1) / 1]                                                                                [Stage 12:>                                                         (0 + 1) / 1]                                                                                [Stage 23:>                                                         (0 + 1) / 1]                                                                                [Stage 29:>                                                         (0 + 1) / 1]                                                                                Lignes brutes lues : 12907
+{
+  "lignes_brutes": 12907,
+  "lignes_silver": 12834,
+  "lignes_quarantaine": 73,
+  "doublons_supprimes": 0,
+  "rejets_par_motif": {
+    "aucun_train_prevu": 73
+  },
+  "avertissements": {
+    "somme_des_causes_hors_99_101": 89,
+    "retard_moyen_sup15_egal_retard_moyen_tous_trains": 2062
+  },
+  "gares_depart_distinctes": 59,
+  "gares_arrivee_distinctes": 59,
+  "periode": [
+    "2018-01-01",
+    "2026-09-01"
+  ],
+  "duree_s": 43.73
+}
+
+Exemples de lignes en quarantaine (un par motif) :
++-----------------+----------+--------+------------------+------------+--------------+-------------+-----------------------+
+|motif_rejet      |date_brute|service |gare_depart       |gare_arrivee|nb_train_prevu|nb_annulation|nb_train_retard_arrivee|
++-----------------+----------+--------+------------------+------------+--------------+-------------+-----------------------+
+|aucun_train_prevu|2020-04   |NATIONAL|PARIS MONTPARNASSE|ST MALO     |0             |8            |0                      |
++-----------------+----------+--------+------------------+------------+--------------+-------------+-----------------------+
+
+Gares les plus rares (fautes de saisie possibles) :
++--------------------------+-----+
+|gare                      |count|
++--------------------------+-----+
+|PARIS VAUGIRARD           |72   |
+|MADRID                    |74   |
+|ITALIE                    |200  |
+|SAINT ETIENNE CHATEAUCREUX|206  |
+|ANNECY                    |208  |
+|DUNKERQUE                 |208  |
+|FRANCFORT                 |208  |
+|GENEVE                    |208  |
+|GRENOBLE                  |208  |
+|LA ROCHELLE VILLE         |208  |
+|LAUSANNE                  |208  |
+|NICE VILLE                |208  |
+|PERPIGNAN                 |208  |
+|ST MALO                   |208  |
+|STUTTGART                 |208  |
++--------------------------+-----+
+only showing top 15 rows
+Silver ecrit : s3a://user-l-lebeldepenguilly-ece/projet-tgv/silver/liaisons_mensuelles (12834 lignes)
+Quarantaine  : s3a://user-l-lebeldepenguilly-ece/projet-tgv/silver/quarantaine (73 lignes)
+Duree totale : 43.73 s

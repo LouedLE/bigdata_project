@@ -1,0 +1,9 @@
+lignes_brutes_duckdb=12907
+lignes_retenues_duckdb=12834
+liaisons_duckdb=118
+liaisons_spark=118
+liaisons_non_appariees=0
+ecarts_comptages=0
+ecart_max_regularite=0.0
+ecarts_rang=0
+verdict=VERIFICATION OK

@@ -1,0 +1,75 @@
+==============================================================================
+02 silver -> gold (PySpark)
+date      : 2026-12-10 15:32:19 UTC
+namespace : user-l-lebeldepenguilly-ece
+pod       : vscode-pyspark-184469-0
+bucket    : s3://user-l-lebeldepenguilly-ece/projet-tgv/
+==============================================================================
+WARNING: Using incubator modules: jdk.incubator.vector
+Spark 4.1.1 | master=local[*]
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 1) / 1]                                                                                [Stage 6:>                                                          (0 + 1) / 1][Stage 15:>                                                         (0 + 1) / 1]                                                                                [Stage 28:>                                                         (0 + 1) / 1]                                                                                [Stage 33:>                                                         (0 + 1) / 1]                                                                                Periode analysee : 2025-10-01 -> 2026-09-01
+Liaisons classees (>= 500 circulations) : 118
+
+10 liaisons les moins regulieres :
++----+-------------------------+--------------------+------------+--------------+----------------+------------------------------------------------+
+|rang|gare_depart              |gare_arrivee        |circulations|regularite_pct|retard_moyen_min|cause_dominante                                 |
++----+-------------------------+--------------------+------------+--------------+----------------+------------------------------------------------+
+|1   |PARIS EST                |STUTTGART           |1520        |41.64         |24.2            |causes externes (meteo, obstacles, malveillance)|
+|2   |ITALIE                   |PARIS LYON          |906         |63.13         |19.7            |gestion du trafic                               |
+|3   |MACON LOCHE              |PARIS LYON          |2690        |66.13         |12.9            |gestion du trafic                               |
+|4   |PARIS EST                |FRANCFORT           |2259        |66.62         |17.0            |causes externes (meteo, obstacles, malveillance)|
+|5   |CHAMBERY CHALLES LES EAUX|PARIS LYON          |3061        |67.4          |13.3            |gestion du trafic                               |
+|6   |LYON PART DIEU           |MARNE LA VALLEE     |4228        |68.26         |12.6            |materiel roulant                                |
+|7   |DOUAI                    |PARIS NORD          |1852        |71.98         |7.1             |gestion du trafic                               |
+|8   |LYON PART DIEU           |MARSEILLE ST CHARLES|5785        |72.22         |13.3            |causes externes (meteo, obstacles, malveillance)|
+|9   |ARRAS                    |PARIS NORD          |5329        |72.36         |6.8             |gestion du trafic                               |
+|10  |LYON PART DIEU           |LILLE               |4100        |72.66         |13.6            |causes externes (meteo, obstacles, malveillance)|
++----+-------------------------+--------------------+------------+--------------+----------------+------------------------------------------------+
+only showing top 10 rows
+10 liaisons les plus regulieres :
++----+------------------+------------------+------------+--------------+------------------------------------------------+
+|rang|gare_depart       |gare_arrivee      |circulations|regularite_pct|cause_dominante                                 |
++----+------------------+------------------+------------+--------------+------------------------------------------------+
+|118 |ZURICH            |PARIS LYON        |1489        |91.74         |causes externes (meteo, obstacles, malveillance)|
+|117 |PARIS MONTPARNASSE|ST MALO           |1283        |89.87         |infrastructure                                  |
+|116 |LAUSANNE          |PARIS LYON        |1163        |89.85         |causes externes (meteo, obstacles, malveillance)|
+|115 |PARIS MONTPARNASSE|BREST             |3209        |89.59         |materiel roulant                                |
+|114 |BREST             |PARIS MONTPARNASSE|3279        |89.54         |causes externes (meteo, obstacles, malveillance)|
+|113 |PARIS EST         |REIMS             |2648        |89.46         |causes externes (meteo, obstacles, malveillance)|
+|112 |REIMS             |PARIS EST         |2598        |88.88         |gestion en gare et reutilisation du materiel    |
+|111 |PARIS LYON        |LYON PART DIEU    |7513        |88.47         |materiel roulant                                |
+|110 |QUIMPER           |PARIS MONTPARNASSE|3172        |87.8          |infrastructure                                  |
+|109 |RENNES            |LYON PART DIEU    |1128        |87.41         |causes externes (meteo, obstacles, malveillance)|
++----+------------------+------------------+------------+--------------+------------------------------------------------+
+only showing top 10 rows
+Repartition des causes dominantes :
++------------------------------------------------+-----+
+|cause_dominante                                 |count|
++------------------------------------------------+-----+
+|causes externes (meteo, obstacles, malveillance)|63   |
+|materiel roulant                                |24   |
+|gestion du trafic                               |12   |
+|gestion en gare et reutilisation du materiel    |10   |
+|infrastructure                                  |7    |
+|prise en charge des voyageurs                   |2    |
++------------------------------------------------+-----+
+
+Regularite annuelle :
++-----+-----------+------------+----------------+-----------------------+--------------------------+
+|annee|nb_liaisons|circulations|trains_en_retard|regularite_ponderee_pct|moyenne_naive_liaisons_pct|
++-----+-----------+------------+----------------+-----------------------+--------------------------+
+|2018 |130        |383053      |68199           |82.19593633257017      |82.06322301594157         |
+|2019 |123        |368835      |51012           |86.16942535280003      |85.68867972186749         |
+|2020 |123        |250584      |31079           |87.59737253775182      |87.47957400859016         |
+|2021 |121        |366568      |41341           |88.72214705047904      |88.49293005039434         |
+|2022 |124        |430843      |61739           |85.67018612348349      |85.38021934752908         |
+|2023 |121        |430062      |63119           |85.32327896907887      |85.07422691959457         |
+|2024 |121        |439992      |60218           |86.31384206985582      |86.12908371245022         |
+|2025 |137        |434624      |65412           |84.94974966867913      |83.96621977904994         |
+|2026 |121        |318473      |59638           |81.27376575094279      |80.77656522645918         |
++-----+-----------+------------+----------------+-----------------------+--------------------------+
+
+Export local : results/classement_liaisons.csv (118 lignes)
+Export local : results/regularite_annuelle.csv (9 lignes)
+Gold ecrit : s3a://user-l-lebeldepenguilly-ece/projet-tgv/gold/classement_liaisons et s3a://user-l-lebeldepenguilly-ece/projet-tgv/gold/regularite_annuelle
+Duree totale : 43.06 s

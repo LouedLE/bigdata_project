@@ -1,0 +1,6 @@
+moteur;format;froid_s;mediane_s;min_s;max_s
+spark;csv;12.277;1.786;1.305;2.417
+spark;parquet;2.702;1.222;1.137;1.517
+duckdb;csv;0.178;0.187;0.169;0.225
+duckdb;parquet;0.169;0.075;0.07;0.076
+# demarrage_spark_s=11.031;demarrage_duckdb_s=0.309

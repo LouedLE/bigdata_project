@@ -1,0 +1,23 @@
+==============================================================================
+04 benchmark Spark vs DuckDB (5 executions par cas)
+date      : 2026-12-10 15:33:05 UTC
+namespace : user-l-lebeldepenguilly-ece
+pod       : vscode-pyspark-184469-0
+bucket    : s3://user-l-lebeldepenguilly-ece/projet-tgv/
+==============================================================================
+WARNING: Using incubator modules: jdk.incubator.vector
+Spark 4.1.1 | master=local[*]
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 1) / 1]                                                                                [Stage 10:>                                                         (0 + 1) / 1]                                                                                Demarrage de la session Spark : 11.031 s
+{'moteur': 'spark', 'format': 'csv', 'froid_s': 12.277, 'mediane_s': 1.786, 'min_s': 1.305, 'max_s': 2.417}
+[Stage 54:>                                                         (0 + 1) / 1]                                                                                [Stage 55:>                                                         (0 + 1) / 1]                                                                                {'moteur': 'spark', 'format': 'parquet', 'froid_s': 2.702, 'mediane_s': 1.222, 'min_s': 1.137, 'max_s': 1.517}
+DuckDB 1.5.5
+Demarrage DuckDB (connexion + secret S3) : 0.309 s
+{'moteur': 'duckdb', 'format': 'csv', 'froid_s': 0.178, 'mediane_s': 0.187, 'min_s': 0.169, 'max_s': 0.225}
+{'moteur': 'duckdb', 'format': 'parquet', 'froid_s': 0.169, 'mediane_s': 0.075, 'min_s': 0.07, 'max_s': 0.076}
+
+Resume (mediane des executions a chaud) :
+  spark   csv         1.786 s   (a froid 12.277 s)
+  spark   parquet     1.222 s   (a froid 2.702 s)
+  duckdb  csv         0.187 s   (a froid 0.178 s)
+  duckdb  parquet     0.075 s   (a froid 0.169 s)
+Resultats : results/benchmark.csv

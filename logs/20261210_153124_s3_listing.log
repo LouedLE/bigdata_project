@@ -1,0 +1,16 @@
+2026-12-10 15:31:26    2.8 MiB projet-tgv/bronze/regularite_mensuelle_tgv_liaisons.csv
+2026-12-10 15:32:49    0 Bytes projet-tgv/gold/classement_liaisons/
+2026-12-10 15:32:52   11.5 KiB projet-tgv/gold/classement_liaisons/_SUCCESS
+2026-12-10 15:32:52   18.5 KiB projet-tgv/gold/classement_liaisons/part-00000-5deddede-e069-4b59-923e-42de88d96e83-c000.snappy.parquet
+2026-12-10 15:32:55    0 Bytes projet-tgv/gold/regularite_annuelle/
+2026-12-10 15:32:56   11.5 KiB projet-tgv/gold/regularite_annuelle/_SUCCESS
+2026-12-10 15:32:56    2.2 KiB projet-tgv/gold/regularite_annuelle/part-00000-0b7ff4f2-4318-4c6f-a84b-c3e4424f4a26-c000.snappy.parquet
+2026-12-10 15:32:02    0 Bytes projet-tgv/silver/liaisons_mensuelles/
+2026-12-10 15:32:06   11.5 KiB projet-tgv/silver/liaisons_mensuelles/_SUCCESS
+2026-12-10 15:32:06  953.1 KiB projet-tgv/silver/liaisons_mensuelles/part-00000-5e58f888-17fc-4142-90a2-47b0b789089d-c000.snappy.parquet
+2026-12-10 15:32:07    0 Bytes projet-tgv/silver/quarantaine/
+2026-12-10 15:32:08   11.5 KiB projet-tgv/silver/quarantaine/_SUCCESS
+2026-12-10 15:32:08    9.4 KiB projet-tgv/silver/quarantaine/part-00000-b97acdc7-3ecb-4ad9-b726-62bc42e7420b-c000.snappy.parquet
+2026-12-10 15:32:13    0 Bytes projet-tgv/silver/rapport_qualite/
+2026-12-10 15:32:16   11.5 KiB projet-tgv/silver/rapport_qualite/_SUCCESS
+2026-12-10 15:32:15  383 Bytes projet-tgv/silver/rapport_qualite/part-00000-901f7617-b5f8-4bc6-9b22-23a5d1a9fb3a-c000.txt

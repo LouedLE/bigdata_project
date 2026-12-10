@@ -1,0 +1,29 @@
+==============================================================================
+00 ingestion -> bronze
+date      : 2026-12-10 15:31:24 UTC
+namespace : user-l-lebeldepenguilly-ece
+pod       : vscode-pyspark-184469-0
+==============================================================================
+Fichier local reutilise : data/raw/regularite_mensuelle_tgv_liaisons.csv
+Taille brute : 2909048 octets (2.91 Mo)
+Lignes physiques (en-tete et retours a la ligne dans les commentaires inclus) : 15425
+sha256 : ea35772466b6c14a601bd9618ade2fd62af6620b4a91ece529ef65ccf8e5a559
+En-tete : ﻿date;service;gare_depart;gare_arrivee;duree_moyenne;nb_train_prevu;nb_annulation;commentaire_annulation;nb_train_depart_retard;retard_moyen_depart;retard_moyen_tous_trains_depart;commentaire_retards_depart;nb_train_retard_arrivee;retard_moyen_arrivee;retard_moyen_tous_trains_arrivee;commentaires_retard_arrivee;nb_train_retard_sup_15;retard_moyen_trains_retard_sup15;nb_train_retard_sup_30;nb_train_retard_sup_60;prct_cause_externe;prct_cause_infra;prct_cause_gestion_trafic;prct_cause_materiel_roulant;prct_cause_gestion_gare;prct_cause_prise_en_charge_voyageurs
+Completed 1.0 MiB/2.8 MiB (8.7 MiB/s) with 1 file(s) remainingCompleted 2.0 MiB/2.8 MiB (14.2 MiB/s) with 1 file(s) remainingCompleted 2.8 MiB/2.8 MiB (18.0 MiB/s) with 1 file(s) remainingupload: data/raw/regularite_mensuelle_tgv_liaisons.csv to s3://user-l-lebeldepenguilly-ece/projet-tgv/bronze/regularite_mensuelle_tgv_liaisons.csv
+Contenu de s3://user-l-lebeldepenguilly-ece/projet-tgv/ :
+2026-12-10 15:31:26    2.8 MiB projet-tgv/bronze/regularite_mensuelle_tgv_liaisons.csv
+2026-12-10 15:25:04    0 Bytes projet-tgv/gold/classement_liaisons/
+2026-12-10 15:25:07   11.5 KiB projet-tgv/gold/classement_liaisons/_SUCCESS
+2026-12-10 15:25:07   18.5 KiB projet-tgv/gold/classement_liaisons/part-00000-c7e0581a-67d5-40b8-999e-1c830e053915-c000.snappy.parquet
+2026-12-10 15:25:09    0 Bytes projet-tgv/gold/regularite_annuelle/
+2026-12-10 15:25:10   11.5 KiB projet-tgv/gold/regularite_annuelle/_SUCCESS
+2026-12-10 15:25:10    2.2 KiB projet-tgv/gold/regularite_annuelle/part-00000-9e535cd4-d261-4eeb-b185-7e5adf0794bd-c000.snappy.parquet
+2026-12-10 15:23:36    0 Bytes projet-tgv/silver/liaisons_mensuelles/
+2026-12-10 15:23:40   11.5 KiB projet-tgv/silver/liaisons_mensuelles/_SUCCESS
+2026-12-10 15:23:40  953.1 KiB projet-tgv/silver/liaisons_mensuelles/part-00000-e4aa3a15-2a0e-482f-bdf9-851013f3697d-c000.snappy.parquet
+2026-12-10 15:23:41    0 Bytes projet-tgv/silver/quarantaine/
+2026-12-10 15:23:42   11.5 KiB projet-tgv/silver/quarantaine/_SUCCESS
+2026-12-10 15:23:42    9.4 KiB projet-tgv/silver/quarantaine/part-00000-b8a49ac2-6e5a-48fa-ae69-7783d52eb6e9-c000.snappy.parquet
+2026-12-10 15:23:47    0 Bytes projet-tgv/silver/rapport_qualite/
+2026-12-10 15:23:49   11.5 KiB projet-tgv/silver/rapport_qualite/_SUCCESS
+2026-12-10 15:23:49  383 Bytes projet-tgv/silver/rapport_qualite/part-00000-ce7df15a-0a92-4198-8ce5-b51c34c56b90-c000.txt

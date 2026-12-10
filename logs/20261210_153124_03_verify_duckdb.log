@@ -1,0 +1,34 @@
+==============================================================================
+03 verification independante (DuckDB)
+date      : 2026-12-10 15:33:04 UTC
+namespace : user-l-lebeldepenguilly-ece
+pod       : vscode-pyspark-184469-0
+bucket    : s3://user-l-lebeldepenguilly-ece/projet-tgv/
+==============================================================================
+DuckDB 1.5.5
+Lignes brutes lues par DuckDB : 12907
+Lignes retenues apres regles : 12834
+         liaisons_duckdb : 118
+          liaisons_spark : 118
+  liaisons_non_appariees : 0
+        ecarts_comptages : 0
+    ecart_max_regularite : 0.0
+             ecarts_rang : 0
+
+Top 5 selon DuckDB :
+rang | gare_depart | gare_arrivee | circulations | regularite_pct
+1 | PARIS EST | STUTTGART | 1520 | 41.6447
+2 | ITALIE | PARIS LYON | 906 | 63.1347
+3 | MACON LOCHE | PARIS LYON | 2690 | 66.1338
+4 | PARIS EST | FRANCFORT | 2259 | 66.6224
+5 | CHAMBERY CHALLES LES EAUX | PARIS LYON | 3061 | 67.3963
+
+Top 5 selon Spark (gold) :
+rang | gare_depart | gare_arrivee | circulations | regularite_pct
+1 | PARIS EST | STUTTGART | 1520 | 41.6447
+2 | ITALIE | PARIS LYON | 906 | 63.1347
+3 | MACON LOCHE | PARIS LYON | 2690 | 66.1338
+4 | PARIS EST | FRANCFORT | 2259 | 66.6224
+5 | CHAMBERY CHALLES LES EAUX | PARIS LYON | 3061 | 67.3963
+
+VERIFICATION OK | duree 1.0 s
